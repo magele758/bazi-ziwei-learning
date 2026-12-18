@@ -1,0 +1,16 @@
+{
+  "input": {
+    "y": 2000,
+    "m": 6,
+    "d": 15,
+    "h": 12,
+    "mi": 0,
+    "gender": "女"
+  },
+  "expected_time_index_used": 6,
+  "expected_five_elements_class": "火六局",
+  "expected_palace_count": 12,
+  "expected_soul_branch": "子",
+  "expected_soul_stem": "戊",
+  "note": "实跑 build_professional_chart(2000, 6, 15, 12, 0, 女)。time_index_used=6 为午时；five_elements_class=火六局；十二宫；命宫地支子（earthly_branch_of_soul_palace 与命宫 earthly_branch 均为子），命宫天干戊。"
+}
